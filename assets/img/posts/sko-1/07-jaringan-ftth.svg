@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Empat segmen jaringan FTTH: feeder dari OLT ke ODC, distribusi ke ODP, drop ke ONT, dan kabel indoor">
+  <rect x="0.5" y="0.5" width="899" height="419" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+
+    <!-- boxes -->
+    <rect x="26" y="120" width="82" height="72" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+    <text x="67" y="152" font-size="13" font-weight="700" fill="#5b21b6" text-anchor="middle">OLT</text>
+    <text x="67" y="170" font-size="10" fill="#7c3aed" text-anchor="middle">di STO</text>
+
+    <rect x="242" y="120" width="80" height="72" rx="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.8"/>
+    <text x="282" y="152" font-size="13" font-weight="700" fill="#0369a1" text-anchor="middle">ODC</text>
+    <text x="282" y="170" font-size="10" fill="#0ea5e9" text-anchor="middle">kabinet</text>
+
+    <rect x="452" y="120" width="80" height="72" rx="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.8"/>
+    <text x="492" y="152" font-size="13" font-weight="700" fill="#0369a1" text-anchor="middle">ODP</text>
+    <text x="492" y="170" font-size="10" fill="#0ea5e9" text-anchor="middle">splitter 1:8</text>
+
+    <rect x="662" y="120" width="80" height="72" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+    <text x="702" y="152" font-size="13" font-weight="700" fill="#047857" text-anchor="middle">ONT</text>
+    <text x="702" y="170" font-size="10" fill="#10b981" text-anchor="middle">di rumah</text>
+
+    <rect x="808" y="132" width="60" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="838" y="152" font-size="9.5" fill="#64748b" text-anchor="middle">perangkat</text>
+    <text x="838" y="166" font-size="9.5" fill="#64748b" text-anchor="middle">user</text>
+
+    <!-- cables -->
+    <line x1="108" y1="156" x2="238" y2="156" stroke="#0ea5e9" stroke-width="6"/>
+    <line x1="322" y1="156" x2="448" y2="156" stroke="#0ea5e9" stroke-width="4.5"/>
+    <line x1="532" y1="156" x2="658" y2="156" stroke="#0ea5e9" stroke-width="3"/>
+    <line x1="742" y1="156" x2="804" y2="156" stroke="#10b981" stroke-width="2.4"/>
+
+    <!-- segment brackets -->
+    <g stroke="#cbd5e1" stroke-width="1.2" fill="none">
+      <path d="M108,238 v-14 h130 v14"/>
+      <path d="M322,238 v-14 h126 v14"/>
+      <path d="M532,238 v-14 h126 v14"/>
+      <path d="M742,238 v-14 h62 v14"/>
+    </g>
+
+    <text x="173" y="264" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">SEGMEN A</text>
+    <text x="173" y="280" font-size="10" fill="#64748b" text-anchor="middle">feeder</text>
+    <text x="173" y="294" font-size="9.5" fill="#94a3b8" text-anchor="middle">12–96 core</text>
+
+    <text x="385" y="264" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">SEGMEN B</text>
+    <text x="385" y="280" font-size="10" fill="#64748b" text-anchor="middle">distribusi</text>
+    <text x="385" y="294" font-size="9.5" fill="#94a3b8" text-anchor="middle">umumnya 6–24 core</text>
+
+    <text x="595" y="264" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">SEGMEN C</text>
+    <text x="595" y="280" font-size="10" fill="#64748b" text-anchor="middle">drop / penanggal</text>
+    <text x="595" y="294" font-size="9.5" fill="#94a3b8" text-anchor="middle">1–2 core</text>
+
+    <text x="773" y="264" font-size="11" font-weight="700" fill="#047857" text-anchor="middle">SEGMEN D</text>
+    <text x="773" y="280" font-size="10" fill="#64748b" text-anchor="middle">indoor</text>
+    <text x="773" y="294" font-size="9.5" fill="#94a3b8" text-anchor="middle">ke perangkat</text>
+
+    <!-- notes -->
+    <text x="450" y="52" font-size="11" fill="#94a3b8" text-anchor="middle">Semakin ke kanan, jumlah core makin sedikit — karena dipecah oleh splitter dan ODP.</text>
+
+    <rect x="26" y="330" width="844" height="58" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="44" y="354" font-size="11" font-weight="600" fill="#334155">Kenapa segmen dibagi begitu?</text>
+    <text x="44" y="372" font-size="11" fill="#64748b">Karena setiap segmen punya kebutuhan core, teknik penarikan, dan titik terminasi berbeda — sehingga bisa dihitung dan diuji terpisah (link budget, OTDR).</text>
+  </g>
+</svg>

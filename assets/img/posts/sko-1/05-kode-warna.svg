@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="Standar kode warna 12 fiber TIA EIA 598 dan struktur 12 tube kali 12 core sama dengan 144 core">
+  <rect x="0.5" y="0.5" width="899" height="499" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+
+    <text x="40" y="42" font-size="12" font-weight="700" letter-spacing="1.6" fill="#94a3b8">URUTAN WARNA TIA/EIA-598</text>
+
+    <!-- chip row 1 -->
+    <g>
+      <rect x="40" y="58" width="126" height="46" rx="8" fill="#2563eb"/>
+      <text x="56" y="87" font-size="12" font-weight="700" fill="#ffffff">01</text>
+      <text x="82" y="87" font-size="13" fill="#ffffff">Biru</text>
+
+      <rect x="174" y="58" width="126" height="46" rx="8" fill="#f97316"/>
+      <text x="190" y="87" font-size="12" font-weight="700" fill="#ffffff">02</text>
+      <text x="216" y="87" font-size="13" fill="#ffffff">Oranye</text>
+
+      <rect x="308" y="58" width="126" height="46" rx="8" fill="#16a34a"/>
+      <text x="324" y="87" font-size="12" font-weight="700" fill="#ffffff">03</text>
+      <text x="350" y="87" font-size="13" fill="#ffffff">Hijau</text>
+
+      <rect x="442" y="58" width="126" height="46" rx="8" fill="#92400e"/>
+      <text x="458" y="87" font-size="12" font-weight="700" fill="#ffffff">04</text>
+      <text x="484" y="87" font-size="13" fill="#ffffff">Cokelat</text>
+
+      <rect x="576" y="58" width="126" height="46" rx="8" fill="#9ca3af"/>
+      <text x="592" y="87" font-size="12" font-weight="700" fill="#ffffff">05</text>
+      <text x="618" y="87" font-size="13" fill="#ffffff">Abu-abu</text>
+
+      <rect x="710" y="58" width="126" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="726" y="87" font-size="12" font-weight="700" fill="#334155">06</text>
+      <text x="752" y="87" font-size="13" fill="#334155">Putih</text>
+    </g>
+
+    <!-- chip row 2 -->
+    <g>
+      <rect x="40" y="112" width="126" height="46" rx="8" fill="#dc2626"/>
+      <text x="56" y="141" font-size="12" font-weight="700" fill="#ffffff">07</text>
+      <text x="82" y="141" font-size="13" fill="#ffffff">Merah</text>
+
+      <rect x="174" y="112" width="126" height="46" rx="8" fill="#111827"/>
+      <text x="190" y="141" font-size="12" font-weight="700" fill="#ffffff">08</text>
+      <text x="216" y="141" font-size="13" fill="#ffffff">Hitam</text>
+
+      <rect x="308" y="112" width="126" height="46" rx="8" fill="#facc15"/>
+      <text x="324" y="141" font-size="12" font-weight="700" fill="#422006">09</text>
+      <text x="350" y="141" font-size="13" fill="#422006">Kuning</text>
+
+      <rect x="442" y="112" width="126" height="46" rx="8" fill="#7c3aed"/>
+      <text x="458" y="141" font-size="12" font-weight="700" fill="#ffffff">10</text>
+      <text x="484" y="141" font-size="13" fill="#ffffff">Violet</text>
+
+      <rect x="576" y="112" width="126" height="46" rx="8" fill="#ec4899"/>
+      <text x="592" y="141" font-size="12" font-weight="700" fill="#ffffff">11</text>
+      <text x="618" y="141" font-size="13" fill="#ffffff">Pink</text>
+
+      <rect x="710" y="112" width="126" height="46" rx="8" fill="#06b6d4"/>
+      <text x="726" y="141" font-size="12" font-weight="700" fill="#ffffff">12</text>
+      <text x="752" y="141" font-size="13" fill="#ffffff">Toska</text>
+    </g>
+
+    <text x="40" y="196" font-size="12" font-weight="700" letter-spacing="1.6" fill="#94a3b8">STRUKTUR KABEL: 12 TUBE × 12 CORE</text>
+
+    <!-- 12 tubes ring -->
+    <g stroke="#ffffff" stroke-width="2">
+      <circle cx="140" cy="330" r="86" fill="#f8fafc" stroke="#e2e8f0"/>
+      <circle cx="226" cy="330" r="15" fill="#2563eb"/>
+      <circle cx="214" cy="373" r="15" fill="#f97316"/>
+      <circle cx="183" cy="404" r="15" fill="#16a34a"/>
+      <circle cx="140" cy="415" r="15" fill="#92400e"/>
+      <circle cx="98" cy="404" r="15" fill="#9ca3af"/>
+      <circle cx="66" cy="373" r="15" fill="#ffffff" stroke="#cbd5e1"/>
+      <circle cx="55" cy="330" r="15" fill="#dc2626"/>
+      <circle cx="66" cy="288" r="15" fill="#111827"/>
+      <circle cx="98" cy="256" r="15" fill="#facc15"/>
+      <circle cx="140" cy="245" r="15" fill="#7c3aed"/>
+      <circle cx="183" cy="256" r="15" fill="#ec4899"/>
+      <circle cx="214" cy="288" r="15" fill="#06b6d4"/>
+    </g>
+    <text x="140" y="334" font-size="11" fill="#64748b" text-anchor="middle">12 tube</text>
+    <text x="140" y="462" font-size="10.5" fill="#94a3b8" text-anchor="middle">identitas tube juga memakai urutan warna yang sama</text>
+
+    <!-- multiplication sign -->
+    <text x="290" y="342" font-size="26" font-weight="700" fill="#cbd5e1">&#215;</text>
+
+    <!-- one tube enlarged -->
+    <circle cx="400" cy="330" r="80" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+    <g stroke="#ffffff" stroke-width="1.6">
+      <circle cx="452" cy="330" r="14" fill="#2563eb"/>
+      <circle cx="445" cy="356" r="14" fill="#f97316"/>
+      <circle cx="426" cy="375" r="14" fill="#16a34a"/>
+      <circle cx="400" cy="382" r="14" fill="#92400e"/>
+      <circle cx="374" cy="375" r="14" fill="#9ca3af"/>
+      <circle cx="355" cy="356" r="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <circle cx="348" cy="330" r="14" fill="#dc2626"/>
+      <circle cx="355" cy="304" r="14" fill="#111827"/>
+      <circle cx="374" cy="285" r="14" fill="#facc15"/>
+      <circle cx="400" cy="278" r="14" fill="#7c3aed"/>
+      <circle cx="426" cy="285" r="14" fill="#ec4899"/>
+      <circle cx="445" cy="304" r="14" fill="#06b6d4"/>
+    </g>
+    <text x="400" y="334" font-size="10.5" fill="#64748b" text-anchor="middle">12 core</text>
+    <text x="400" y="462" font-size="10.5" fill="#94a3b8" text-anchor="middle">satu tube berisi 12 fiber berwarna</text>
+
+    <!-- equation -->
+    <g>
+      <rect x="540" y="272" width="320" height="132" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+      <text x="566" y="308" font-size="12" fill="#0369a1">Kapasitas maksimum satu kabel:</text>
+      <text x="566" y="346" font-size="15" font-weight="700" fill="#0c4a6e">12 &#215; 12 = 144 core</text>
+      <text x="566" y="372" font-size="11.5" fill="#0c4a6e">Jembatan keledai urutan warna:</text>
+      <text x="566" y="390" font-size="11.5" font-weight="700" fill="#0369a1">BOHCAP – MEHIKUVIPITOS</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="Tiga jenis serat optik: single mode, multi mode step index, dan multi mode graded index">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="50%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <marker id="na" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0ea5e9"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="429" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+
+    <!-- PANEL 1 : SMF -->
+    <text x="40" y="44" font-size="12" font-weight="700" letter-spacing="1.2" fill="#0369a1">SINGLE MODE (SMF)</text>
+    <rect x="36" y="128" width="258" height="144" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="36" y="195" width="258" height="10" fill="#0ea5e9"/>
+    <line x1="44" y1="200" x2="286" y2="200" stroke="#082f49" stroke-width="1.6" marker-end="url(#na)"/>
+    <text x="40" y="162" font-size="10" fill="#94a3b8">cladding</text>
+    <text x="165" y="292" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">Core ±9 µm</text>
+    <text x="165" y="310" font-size="11" fill="#64748b" text-anchor="middle">Satu jalur cahaya, lurus di sumbu.</text>
+    <text x="165" y="326" font-size="11" fill="#64748b" text-anchor="middle">Dispersi minimum → jarak jauh.</text>
+
+    <!-- PANEL 2 : MMF step index -->
+    <text x="322" y="44" font-size="12" font-weight="700" letter-spacing="1.2" fill="#0369a1">MULTI MODE — STEP INDEX</text>
+    <rect x="318" y="128" width="258" height="144" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="318" y="172" width="258" height="56" fill="#bae6fd" stroke="#7dd3fc"/>
+    <polyline points="326,214 392,180 458,220 524,180 568,206" fill="none" stroke="#0ea5e9" stroke-width="1.5"/>
+    <polyline points="326,200 400,218 470,182 540,218 568,196" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+    <polyline points="326,222 410,184 480,212 550,186 568,214" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="322" y="162" font-size="10" fill="#94a3b8">cladding</text>
+    <text x="447" y="292" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">Core 50 / 62,5 µm</text>
+    <text x="447" y="310" font-size="11" fill="#64748b" text-anchor="middle">Banyak mode merambat, zig-zag.</text>
+    <text x="447" y="326" font-size="11" fill="#64748b" text-anchor="middle">Dispersi besar → jarak pendek.</text>
+
+    <!-- PANEL 3 : MMF graded index -->
+    <text x="604" y="44" font-size="12" font-weight="700" letter-spacing="1.2" fill="#0369a1">MULTI MODE — GRADED INDEX</text>
+    <rect x="600" y="128" width="258" height="144" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+    <rect x="600" y="172" width="258" height="56" fill="url(#grad)" stroke="#7dd3fc"/>
+    <path d="M608,200 q40,-26 80,0 t80,0 t80,0" fill="none" stroke="#0ea5e9" stroke-width="1.5"/>
+    <path d="M608,200 q40,-44 80,0 t80,0 t80,0" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+    <path d="M608,200 q40,-12 80,0 t80,0 t80,0" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="604" y="162" font-size="10" fill="#94a3b8">cladding</text>
+    <text x="729" y="292" font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">Core 50 / 62,5 µm</text>
+    <text x="729" y="310" font-size="11" fill="#64748b" text-anchor="middle">Indeks bias menurun ke tepi,</text>
+    <text x="729" y="326" font-size="11" fill="#64748b" text-anchor="middle">jalur melengkung → dispersi kecil.</text>
+
+    <text x="450" y="380" font-size="11" fill="#94a3b8" text-anchor="middle">Diameter core menentukan berapa banyak “jalur” cahaya yang bisa merambat.</text>
+    <text x="450" y="400" font-size="11" fill="#94a3b8" text-anchor="middle">Semakin banyak mode, semakin besar peluang tiap mode tiba di waktu berbeda (dispersi).</text>
+  </g>
+</svg>
