@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="Diagram prinsip kerja fusion splicer menyelaraskan inti serat optik menggunakan lampu, cermin miring, dan dua kamera sumbu X dan Y">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="459" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+
+    <text x="450" y="28" font-size="13" font-weight="700" fill="#334155" text-anchor="middle">Bagaimana splicer menyelaraskan inti</text>
+
+    <!-- Lamp -->
+    <rect x="48" y="150" width="70" height="90" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
+    <text x="83" y="192" font-size="11" font-weight="700" fill="#b45309" text-anchor="middle">lampu</text>
+    <text x="83" y="208" font-size="9.5" fill="#b45309" text-anchor="middle">sumber</text>
+    <!-- lamp rays icon -->
+    <g stroke="#f59e0b" stroke-width="1.4" stroke-linecap="round">
+      <line x1="118" y1="175" x2="128" y2="175"/>
+      <line x1="118" y1="195" x2="128" y2="195"/>
+      <line x1="118" y1="215" x2="128" y2="215"/>
+    </g>
+
+    <!-- Collimated light beams -->
+    <g stroke="#fde68a" stroke-width="2.2" stroke-linecap="round">
+      <line x1="128" y1="175" x2="360" y2="175"/>
+      <line x1="128" y1="195" x2="360" y2="195"/>
+      <line x1="128" y1="215" x2="360" y2="215"/>
+    </g>
+    <text x="240" y="158" font-size="10" font-weight="600" fill="#b45309" text-anchor="middle">cahaya terkolimasi</text>
+    <path d="M176,162 L290,162" stroke="#f59e0b" stroke-width="1.2" fill="none" marker-end="url(#ar)" opacity="0.7"/>
+
+    <!-- Fiber horizontal -->
+    <rect x="150" y="250" width="420" height="24" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <!-- cladding/outer -->
+    <rect x="154" y="254" width="412" height="16" rx="8" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1"/>
+    <!-- core bright line -->
+    <line x1="158" y1="262" x2="562" y2="262" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="158" y1="262" x2="562" y2="262" stroke="#0ea5e9" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="360" y="292" font-size="10.5" font-weight="600" fill="#0369a1" text-anchor="middle">serat optik (inti di tengah)</text>
+    <!-- splice point -->
+    <line x1="360" y1="248" x2="360" y2="276" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <text x="360" y="244" font-size="9.5" fill="#7c3aed" text-anchor="middle">titik sambung</text>
+
+    <!-- 45deg mirror above fiber -->
+    <g transform="translate(360,195)">
+      <rect x="-40" y="-4" width="80" height="8" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6" transform="rotate(-45)"/>
+    </g>
+    <text x="402" y="170" font-size="10.5" font-weight="700" fill="#5b21b6">cermin</text>
+    <text x="402" y="182" font-size="9.5" fill="#7c3aed">miring 45°</text>
+
+    <!-- reflected light down to cameras -->
+    <g stroke="#c4b5fd" stroke-width="1.8" stroke-dasharray="5 4">
+      <line x1="330" y1="225" x2="270" y2="320"/>
+      <line x1="360" y1="225" x2="360" y2="320"/>
+      <line x1="390" y1="225" x2="450" y2="320"/>
+    </g>
+
+    <!-- Camera X -->
+    <rect x="220" y="322" width="100" height="56" rx="8" fill="#f8fafc" stroke="#0ea5e9" stroke-width="1.8"/>
+    <text x="270" y="344" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">kamera X</text>
+    <text x="270" y="360" font-size="9.5" fill="#64748b" text-anchor="middle">sumbu horizontal</text>
+    <!-- lens -->
+    <rect x="258" y="314" width="24" height="10" rx="3" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+
+    <!-- Camera Y -->
+    <rect x="400" y="322" width="100" height="56" rx="8" fill="#f8fafc" stroke="#0ea5e9" stroke-width="1.8"/>
+    <text x="450" y="344" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">kamera Y</text>
+    <text x="450" y="360" font-size="9.5" fill="#64748b" text-anchor="middle">sumbu vertikal</text>
+    <rect x="438" y="314" width="24" height="10" rx="3" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+
+    <!-- perpendicular arrows label -->
+    <path d="M270,390 L270,406 L286,406" fill="none" stroke="#94a3b8" stroke-width="1.4" marker-end="url(#ar)"/>
+    <text x="260" y="402" font-size="9.5" fill="#64748b" text-anchor="end">X</text>
+    <text x="292" y="410" font-size="9.5" fill="#64748b">Y</text>
+    <text x="360" y="410" font-size="9.5" fill="#94a3b8" text-anchor="middle">pandangan tegak lurus</text>
+
+    <!-- Right inset: cross section -->
+    <rect x="640" y="110" width="220" height="260" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="750" y="134" font-size="11" font-weight="700" fill="#334155" text-anchor="middle">Penampang ujung serat</text>
+    <!-- cross section circle -->
+    <circle cx="750" cy="230" r="62" fill="#334155" stroke="#64748b" stroke-width="2"/>
+    <circle cx="750" cy="230" r="54" fill="#475569"/>
+    <!-- core bright dot -->
+    <circle cx="750" cy="230" r="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="2"/>
+    <circle cx="750" cy="230" r="4" fill="#ffffff"/>
+    <!-- labels -->
+    <line x1="804" y1="186" x2="830" y2="164" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="832" y="162" font-size="9.5" fill="#64748b">selubung</text>
+    <text x="832" y="174" font-size="9.5" fill="#64748b">gelap</text>
+    <line x1="760" y1="230" x2="820" y2="250" stroke="#0ea5e9" stroke-width="1.2"/>
+    <text x="822" y="248" font-size="9.5" font-weight="600" fill="#0369a1">inti</text>
+    <text x="822" y="260" font-size="9.5" font-weight="600" fill="#0369a1">terang</text>
+    <text x="750" y="330" font-size="9.5" fill="#64748b" text-anchor="middle">selubung gelap · inti terang</text>
+    <text x="750" y="346" font-size="9.5" fill="#94a3b8" text-anchor="middle">citra yang dilihat kamera</text>
+
+    <!-- Bottom caption -->
+    <rect x="24" y="424" width="852" height="24" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="450" y="440" font-size="10" fill="#64748b" text-anchor="middle">Komputer menentukan garis tengah inti dari citra, menggerakkan serat di sumbu X, Y, Z sampai sejajar, lalu menaksir loss sebelum melebur.</text>
+
+  </g>
+</svg>

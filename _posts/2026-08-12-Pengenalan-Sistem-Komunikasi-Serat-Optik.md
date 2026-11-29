@@ -3,8 +3,9 @@ title: "Mengenal Serat Optik: dari Sehelai Kaca Tipis ke Jaringan FTTH"
 date: 2026-08-12 10:00:00 +0700
 categories: [Telekomunikasi, Jaringan, Serat Optik]
 tags: [fiber optic, fttx, ftth, jaringan akses, modul praktikum]
+mermaid: true
 image:
-  path: /assets/img/posts/sko-1/cover.png
+  path: /assets/img/cover.png
   alt: "Ilustrasi serat optik dan jaringan FTTH"
 math: true
 toc: true

@@ -4,7 +4,7 @@ date: 2025-07-07 12:30:00 +0800
 categories: [IoT, Tutorial, Microcontroller, Arduino, ESP32, ESP8266]
 math: true
 tags: [ESP8266, IoT, Sensor]
-pin: true
+pin: false
 image:
   path: /assets/img/weather-station.png 
   alt: "Mini Weather Station Display with MCU Wemos D1 mini and Tft Diplay St7789 240x240 Pixels"

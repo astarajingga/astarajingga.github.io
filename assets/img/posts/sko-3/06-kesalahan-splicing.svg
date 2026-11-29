@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-label="Diagram empat kesalahan sambungan fusion splicing: bubble, thin, fat, dan pemisahan beserta penyebab dan solusinya">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="459" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+
+    <text x="450" y="28" font-size="13" font-weight="700" fill="#334155" text-anchor="middle">Empat kesalahan sambungan dan cara membacanya</text>
+
+    <!-- Panel 1: BUBBLE -->
+    <g transform="translate(24,48)">
+      <rect x="0" y="0" width="204" height="340" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <text x="102" y="24" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">BUBBLE</text>
+      <!-- sketch -->
+      <rect x="16" y="44" width="172" height="80" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="24" y="76" width="60" height="16" rx="4" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+      <rect x="120" y="76" width="60" height="16" rx="4" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+      <!-- bubble at joint -->
+      <circle cx="102" cy="84" r="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
+      <circle cx="102" cy="84" r="4" fill="#fde68a" stroke="#f59e0b" stroke-width="1"/>
+      <line x1="84" y1="84" x2="92" y2="84" stroke="#0ea5e9" stroke-width="1.2"/>
+      <line x1="112" y1="84" x2="120" y2="84" stroke="#0ea5e9" stroke-width="1.2"/>
+      <text x="102" y="112" font-size="9.5" fill="#b45309" text-anchor="middle">gelembung di sambungan</text>
+      <!-- cause -->
+      <text x="16" y="148" font-size="10" font-weight="700" fill="#334155">Penyebab:</text>
+      <text x="16" y="164" font-size="9.5" fill="#64748b">• ujung potongan jelek</text>
+      <text x="16" y="178" font-size="9.5" fill="#64748b">• serat kotor debu</text>
+      <text x="16" y="192" font-size="9.5" fill="#64748b">• prefuse pendek (MM)</text>
+      <!-- solution -->
+      <text x="16" y="218" font-size="10" font-weight="700" fill="#0369a1">Solusi:</text>
+      <text x="16" y="234" font-size="9.5" fill="#0369a1">• potong ulang serat</text>
+      <text x="16" y="248" font-size="9.5" fill="#0369a1">• setel prefuse</text>
+    </g>
+
+    <!-- Panel 2: THIN -->
+    <g transform="translate(240,48)">
+      <rect x="0" y="0" width="204" height="340" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <text x="102" y="24" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">THIN</text>
+      <!-- sketch -->
+      <rect x="16" y="44" width="172" height="80" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="24" y="76" width="56" height="16" rx="4" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+      <rect x="124" y="76" width="56" height="16" rx="4" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+      <!-- thin neck -->
+      <path d="M80,76 L96,80 L108,80 L124,76 L124,92 L108,88 L96,88 L80,92 Z" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+      <text x="102" y="112" font-size="9.5" fill="#b45309" text-anchor="middle">sambungan menyempit</text>
+      <!-- cause -->
+      <text x="16" y="148" font-size="10" font-weight="700" fill="#334155">Penyebab:</text>
+      <text x="16" y="164" font-size="9.5" fill="#64748b">• fungsi TAPER menyala</text>
+      <text x="16" y="178" font-size="9.5" fill="#64748b">• ujung serat mengecil</text>
+      <text x="16" y="192" font-size="9.5" fill="#64748b">• daya arc terlalu tinggi</text>
+      <!-- solution -->
+      <text x="16" y="218" font-size="10" font-weight="700" fill="#0369a1">Solusi:</text>
+      <text x="16" y="234" font-size="9.5" fill="#0369a1">• matikan TAPER</text>
+      <text x="16" y="248" font-size="9.5" fill="#0369a1">• cek kondisi serat</text>
+      <text x="16" y="262" font-size="9.5" fill="#0369a1">• kurangi daya arc</text>
+    </g>
+
+    <!-- Panel 3: FAT -->
+    <g transform="translate(456,48)">
+      <rect x="0" y="0" width="204" height="340" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <text x="102" y="24" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">FAT</text>
+      <!-- sketch -->
+      <rect x="16" y="44" width="172" height="80" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="24" y="76" width="56" height="16" rx="4" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+      <rect x="124" y="76" width="56" height="16" rx="4" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+      <!-- fat bulge -->
+      <path d="M80,76 L94,70 L110,70 L124,76 L124,92 L110,98 L94,98 L80,92 Z" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+      <text x="102" y="112" font-size="9.5" fill="#b45309" text-anchor="middle">sambungan menggembung</text>
+      <!-- cause -->
+      <text x="16" y="148" font-size="10" font-weight="700" fill="#334155">Penyebab:</text>
+      <text x="16" y="164" font-size="9.5" fill="#64748b">• ujung serat membesar</text>
+      <text x="16" y="178" font-size="9.5" fill="#64748b">• ujung serat rusak</text>
+      <!-- solution -->
+      <text x="16" y="218" font-size="10" font-weight="700" fill="#0369a1">Solusi:</text>
+      <text x="16" y="234" font-size="9.5" fill="#0369a1">• pakai fungsi STUFF</text>
+      <text x="16" y="248" font-size="9.5" fill="#0369a1">  CHECK</text>
+    </g>
+
+    <!-- Panel 4: PEMISAHAN -->
+    <g transform="translate(672,48)">
+      <rect x="0" y="0" width="204" height="340" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <text x="102" y="24" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">PEMISAHAN</text>
+      <!-- sketch -->
+      <rect x="16" y="44" width="172" height="80" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+      <rect x="24" y="76" width="56" height="16" rx="4" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+      <rect x="124" y="76" width="56" height="16" rx="4" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+      <!-- gap -->
+      <line x1="86" y1="72" x2="86" y2="96" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="2 2"/>
+      <line x1="118" y1="72" x2="118" y2="96" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="2 2"/>
+      <path d="M88,84 L116,84" stroke="#f59e0b" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+      <text x="102" y="112" font-size="9.5" fill="#b45309" text-anchor="middle">celah, tidak menyatu</text>
+      <!-- cause -->
+      <text x="16" y="148" font-size="10" font-weight="700" fill="#334155">Penyebab:</text>
+      <text x="16" y="164" font-size="9.5" fill="#64748b">• ujung serat mengecil</text>
+      <text x="16" y="178" font-size="9.5" fill="#64748b">• daya arc besar</text>
+      <text x="16" y="192" font-size="9.5" fill="#64748b">• prefuse terlalu lama</text>
+      <!-- solution -->
+      <text x="16" y="218" font-size="10" font-weight="700" fill="#0369a1">Solusi:</text>
+      <text x="16" y="234" font-size="9.5" fill="#0369a1">• STUFF CHECK</text>
+      <text x="16" y="248" font-size="9.5" fill="#0369a1">• kurangi daya arc</text>
+      <text x="16" y="262" font-size="9.5" fill="#0369a1">• atur prefuse</text>
+    </g>
+
+    <!-- Bottom note -->
+    <rect x="24" y="402" width="852" height="40" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="450" y="419" font-size="10" fill="#64748b" text-anchor="middle">Semua gejala ini berujung pada satu hal: loss sambungan naik. Splicer modern menampilkan estimasi loss setelah peleburan —</text>
+    <text x="450" y="433" font-size="10" fill="#64748b" text-anchor="middle">periksa sebelum menerima hasil.</text>
+
+  </g>
+</svg>

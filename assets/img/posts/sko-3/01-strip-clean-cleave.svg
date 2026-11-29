@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="Diagram tiga tahap persiapan serat optik: strip melepas coating dan jacket dengan stripper, clean mengusap serat dengan tissue dan alkohol, cleave memotong ujung serat dengan fiber cleaver sehingga permukaan rata penuh bulan sabit">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="379" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+
+    <!-- title -->
+    <text x="450" y="28" font-size="13" font-weight="700" fill="#334155" text-anchor="middle">Strip, Clean, Cleave — menyiapkan ujung serat</text>
+
+    <!-- panel A -->
+    <rect x="24" y="52" width="260" height="272" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="154" y="76" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">1 · STRIP</text>
+    <!-- fiber: jacket, coating, cladding, core -->
+    <rect x="44" y="158" width="72" height="20" rx="4" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+    <rect x="116" y="162" width="42" height="12" rx="3" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2"/>
+    <rect x="158" y="166" width="88" height="4" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+    <line x1="158" y1="168" x2="246" y2="168" stroke="#0369a1" stroke-width="1.6"/>
+    <path d="M116,152 l-8,-6 M158,152 l8,-6" stroke="#94a3b8" stroke-width="1" fill="none"/>
+    <!-- stripper: dua gagang + rahang -->
+    <path d="M126,104 L152,140 M182,104 L156,140" stroke="#64748b" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <circle cx="154" cy="142" r="3.5" fill="#94a3b8"/>
+    <path d="M148,143 L143,157 M160,143 L165,157" stroke="#475569" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <text x="204" y="118" font-size="9.5" font-weight="600" fill="#0369a1" text-anchor="middle">stripper</text>
+    <text x="154" y="242" font-size="10" fill="#64748b" text-anchor="middle">coating &amp; jacket dilepas</text>
+    <text x="154" y="264" font-size="10" fill="#64748b" text-anchor="middle">cladding harus utuh</text>
+    <text x="154" y="286" font-size="10" fill="#64748b" text-anchor="middle">pakai stripper sesuai diameter</text>
+
+    <!-- arrow A -> B -->
+    <line x1="286" y1="180" x2="318" y2="180" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ar)"/>
+
+    <!-- panel B -->
+    <rect x="320" y="52" width="260" height="272" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="450" y="76" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">2 · CLEAN</text>
+    <rect x="348" y="164" width="204" height="8" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+    <line x1="348" y1="168" x2="552" y2="168" stroke="#0369a1" stroke-width="2"/>
+    <!-- tissue yang mengusap -->
+    <rect x="420" y="140" width="54" height="52" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4" transform="rotate(-12 447 166)"/>
+    <path d="M428,152 l38,-8" stroke="#cbd5e1" stroke-width="1" transform="rotate(-12 447 166)"/>
+    <text x="447" y="120" font-size="9.5" font-weight="600" fill="#0369a1" text-anchor="middle">tissue</text>
+    <!-- tetes alkohol -->
+    <path d="M520,112 C512,126 508,132 508,138 A10,10 0 0 0 528,138 C528,132 524,126 520,112 Z" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.3"/>
+    <text x="540" y="136" font-size="9.5" font-weight="600" fill="#0369a1" text-anchor="middle">alkohol</text>
+    <text x="450" y="242" font-size="10" fill="#64748b" text-anchor="middle">tissue + alkohol, usap searah serat</text>
+    <text x="450" y="264" font-size="10" fill="#64748b" text-anchor="middle">debu = gelembung &amp; loss</text>
+    <text x="450" y="286" font-size="10" fill="#64748b" text-anchor="middle">jangan menyentuh ujung dengan tangan</text>
+
+    <!-- arrow B -> C -->
+    <line x1="582" y1="180" x2="614" y2="180" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#ar)"/>
+
+    <!-- panel C -->
+    <rect x="616" y="52" width="260" height="272" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="746" y="76" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">3 · CLEAVE</text>
+    <!-- fiber cleaver -->
+    <rect x="636" y="158" width="112" height="46" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+    <path d="M660,158 v-16 h30 v16" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.4"/>
+    <path d="M692,180 l16,-14 6,6 -16,14 z" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+    <rect x="748" y="164" width="44" height="6" rx="3" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+    <line x1="748" y1="167" x2="792" y2="167" stroke="#0369a1" stroke-width="1.6"/>
+    <text x="692" y="220" font-size="9.5" font-weight="600" fill="#0369a1" text-anchor="middle">fiber cleaver</text>
+    <!-- inset penampang ujung serat: full moon -->
+    <circle cx="822" cy="120" r="26" fill="#ffffff" stroke="#0ea5e9" stroke-width="1.8"/>
+    <circle cx="822" cy="120" r="19" fill="#e0f2fe" stroke="#94a3b8" stroke-width="1"/>
+    <path d="M816,102 A19,19 0 0 0 816,138 A16,19 0 0 1 816,102 Z" fill="#cbd5e1" opacity="0.85"/>
+    <text x="822" y="158" font-size="9.5" font-weight="600" fill="#0369a1" text-anchor="middle">full moon</text>
+    <text x="746" y="256" font-size="10" fill="#64748b" text-anchor="middle">potongan siku 90°</text>
+    <text x="746" y="286" font-size="10" fill="#64748b" text-anchor="middle">permukaan rata → hamburan minimum</text>
+
+    <!-- bottom note -->
+    <text x="450" y="354" font-size="10.5" fill="#64748b" text-anchor="middle">Strip → Clean → Cleave: tiga kunci keberhasilan splicing maupun terminasi konektor.</text>
+  </g>
+</svg>

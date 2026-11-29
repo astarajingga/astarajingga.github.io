@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Alur praktikum splicing serat optik: kolom A mengupas kabel distribusi lima langkah dan kolom B fusion splicing delapan langkah dengan peringatan keselamatan">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="519" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+
+    <text x="450" y="28" font-size="13" font-weight="700" fill="#334155" text-anchor="middle">Alur praktikum splicing</text>
+
+    <!-- Column A -->
+    <rect x="24" y="48" width="410" height="390" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="229" y="72" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">A · Mengupas kabel distribusi</text>
+
+    <!-- A steps -->
+    <g>
+      <!-- 1 -->
+      <circle cx="52" cy="100" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="52" y="104" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">1</text>
+      <text x="74" y="104" font-size="10.5" fill="#334155">Siapkan kabel distribusi</text>
+
+      <!-- 2 -->
+      <circle cx="52" cy="140" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="52" y="144" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">2</text>
+      <text x="74" y="140" font-size="10.5" fill="#334155">Potong sling ±1 m dengan cutter</text>
+      <text x="74" y="154" font-size="9.5" fill="#64748b">+ sarung tangan</text>
+
+      <!-- 3 -->
+      <circle cx="52" cy="188" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="52" y="192" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">3</text>
+      <text x="74" y="188" font-size="10.5" fill="#334155">Kupas jaket terluar, tarik benang</text>
+      <text x="74" y="202" font-size="10.5" fill="#334155">kuning berlawanan arah</text>
+
+      <!-- 4 -->
+      <circle cx="52" cy="236" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="52" y="240" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">4</text>
+      <text x="74" y="240" font-size="10.5" fill="#334155">Bersihkan jeli dengan kain lap</text>
+
+      <!-- 5 -->
+      <circle cx="52" cy="280" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="52" y="284" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">5</text>
+      <text x="74" y="276" font-size="10.5" fill="#334155">Buang filler &amp; strengthen,</text>
+      <text x="74" y="290" font-size="10.5" fill="#334155">isolasi ujung kupasan</text>
+    </g>
+    <!-- vertical connector line -->
+    <line x1="52" y1="113" x2="52" y2="127" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="52" y1="153" x2="52" y2="175" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="52" y1="201" x2="52" y2="223" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="52" y1="249" x2="52" y2="267" stroke="#cbd5e1" stroke-width="1.5"/>
+
+    <!-- Column B -->
+    <rect x="466" y="48" width="410" height="390" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="671" y="72" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">B · Fusion splicing</text>
+
+    <!-- B steps -->
+    <g>
+      <circle cx="494" cy="100" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="494" y="104" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">1</text>
+      <text x="516" y="104" font-size="10.5" fill="#334155">Masukkan protection sleeve</text>
+
+      <circle cx="494" cy="136" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="494" y="140" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">2</text>
+      <text x="516" y="140" font-size="10.5" fill="#334155">Kupas jaket dengan fiber stripper ±4 cm</text>
+
+      <circle cx="494" cy="172" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="494" y="176" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">3</text>
+      <text x="516" y="176" font-size="10.5" fill="#334155">Hilangkan coating sampai tersisa core + cladding</text>
+
+      <circle cx="494" cy="208" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="494" y="212" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">4</text>
+      <text x="516" y="212" font-size="10.5" fill="#334155">Bersihkan dengan tisu + alkohol</text>
+
+      <circle cx="494" cy="244" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="494" y="248" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">5</text>
+      <text x="516" y="248" font-size="10.5" fill="#334155">Cleave siku dengan fiber cleaver</text>
+
+      <circle cx="494" cy="280" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="494" y="284" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">6</text>
+      <text x="516" y="284" font-size="10.5" fill="#334155">Letakkan di holder, tutup wind protector</text>
+
+      <circle cx="494" cy="316" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="494" y="320" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">7</text>
+      <text x="516" y="320" font-size="10.5" fill="#334155">Jalankan program splicing otomatis</text>
+
+      <circle cx="494" cy="352" r="13" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+      <text x="494" y="356" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">8</text>
+      <text x="516" y="352" font-size="10.5" fill="#334155">Masukkan ke heater untuk</text>
+      <text x="516" y="366" font-size="10.5" fill="#334155">menyusutkan sleeve</text>
+    </g>
+    <!-- B connectors -->
+    <line x1="494" y1="113" x2="494" y2="123" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="494" y1="149" x2="494" y2="159" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="494" y1="185" x2="494" y2="195" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="494" y1="221" x2="494" y2="231" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="494" y1="257" x2="494" y2="267" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="494" y1="293" x2="494" y2="303" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="494" y1="329" x2="494" y2="339" stroke="#cbd5e1" stroke-width="1.5"/>
+
+    <!-- Warning -->
+    <rect x="24" y="452" width="852" height="50" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="44" y="472" font-size="10.5" font-weight="700" fill="#b45309">Peringatan:</text>
+    <text x="118" y="472" font-size="10" fill="#92400e">Pecahan serat optik dapat melukai dan masuk ke pembuluh darah — selalu pakai kacamata dan sarung tangan,</text>
+    <text x="44" y="488" font-size="10" fill="#92400e">buang pecahan di wadah khusus.</text>
+
+  </g>
+</svg>

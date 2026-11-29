@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="Diagram FTTH end-to-end: STO berisi OLT dan FTM/ODF, kabel feeder ke ODC, distribusi ke ODP dengan splitter 1:8, drop ke OTP di rumah, lalu kabel indoor ke roset, ONT, dan perangkat; segmen A sampai D dengan jumlah core; legenda aktif vs pasif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="439" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+
+    <!-- title -->
+    <text x="450" y="28" font-size="13" font-weight="700" fill="#334155" text-anchor="middle">FTTH end-to-end: dari STO sampai perangkat pelanggan</text>
+
+    <!-- chain boxes y=96 h=84 -->
+    <!-- STO -->
+    <rect x="24" y="96" width="132" height="84" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="90" y="116" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">STO</text>
+    <rect x="36" y="126" width="56" height="22" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+    <text x="64" y="141" font-size="9.5" font-weight="600" fill="#5b21b6" text-anchor="middle">OLT</text>
+    <rect x="98" y="126" width="50" height="22" rx="5" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.4"/>
+    <text x="123" y="141" font-size="9.5" font-weight="600" fill="#0369a1" text-anchor="middle">FTM/ODF</text>
+    <text x="90" y="166" font-size="9.5" fill="#94a3b8" text-anchor="middle">kantor pusat</text>
+
+    <!-- ODC -->
+    <rect x="200" y="96" width="76" height="84" rx="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.8"/>
+    <text x="238" y="138" font-size="12" font-weight="700" fill="#0369a1" text-anchor="middle">ODC</text>
+    <text x="238" y="156" font-size="9.5" fill="#0369a1" text-anchor="middle">kabinet</text>
+
+    <!-- ODP -->
+    <rect x="320" y="96" width="76" height="84" rx="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.8"/>
+    <text x="358" y="138" font-size="12" font-weight="700" fill="#0369a1" text-anchor="middle">ODP</text>
+    <text x="358" y="156" font-size="9.5" fill="#0369a1" text-anchor="middle">splitter 1:8</text>
+
+    <!-- OTP -->
+    <rect x="440" y="96" width="76" height="84" rx="10" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.8"/>
+    <text x="478" y="138" font-size="12" font-weight="700" fill="#0369a1" text-anchor="middle">OTP</text>
+    <text x="478" y="156" font-size="9.5" fill="#0369a1" text-anchor="middle">dinding rumah</text>
+
+    <!-- roset -->
+    <rect x="560" y="96" width="66" height="84" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="593" y="138" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">roset</text>
+    <text x="593" y="156" font-size="9.5" fill="#94a3b8" text-anchor="middle">1–2 port</text>
+
+    <!-- ONT -->
+    <rect x="668" y="96" width="80" height="84" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+    <text x="708" y="138" font-size="12" font-weight="700" fill="#047857" text-anchor="middle">ONT</text>
+    <text x="708" y="156" font-size="9.5" fill="#10b981" text-anchor="middle">optik→elektrik</text>
+
+    <!-- devices -->
+    <rect x="792" y="96" width="86" height="84" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="835" y="114" font-size="11" font-weight="700" fill="#334155" text-anchor="middle">Perangkat</text>
+    <text x="835" y="132" font-size="9.5" fill="#64748b" text-anchor="middle">Wi-Fi/router</text>
+    <text x="835" y="147" font-size="9.5" fill="#64748b" text-anchor="middle">telepon</text>
+    <text x="835" y="162" font-size="9.5" fill="#64748b" text-anchor="middle">IPTV</text>
+
+    <!-- cables -->
+    <line x1="156" y1="138" x2="200" y2="138" stroke="#0ea5e9" stroke-width="5"/>
+    <line x1="276" y1="138" x2="320" y2="138" stroke="#0ea5e9" stroke-width="4.5"/>
+    <line x1="396" y1="138" x2="440" y2="138" stroke="#0ea5e9" stroke-width="3"/>
+    <line x1="516" y1="138" x2="560" y2="138" stroke="#10b981" stroke-width="2.4"/>
+    <line x1="626" y1="138" x2="668" y2="138" stroke="#10b981" stroke-width="1.8"/>
+    <line x1="748" y1="138" x2="792" y2="138" stroke="#334155" stroke-width="1.8"/>
+
+    <!-- segment brackets -->
+    <g stroke="#cbd5e1" stroke-width="1.2" fill="none">
+      <path d="M156,210 v-12 h44 v12"/>
+      <path d="M276,210 v-12 h44 v12"/>
+      <path d="M396,210 v-12 h44 v12"/>
+      <path d="M516,210 v-12 h232 v12"/>
+    </g>
+
+    <!-- segment A -->
+    <text x="178" y="234" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">SEGMEN A</text>
+    <text x="178" y="250" font-size="9.5" fill="#64748b" text-anchor="middle">feeder</text>
+    <text x="178" y="264" font-size="9.5" fill="#94a3b8" text-anchor="middle">48–264 core</text>
+
+    <!-- segment B -->
+    <text x="298" y="234" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">SEGMEN B</text>
+    <text x="298" y="250" font-size="9.5" fill="#64748b" text-anchor="middle">distribusi</text>
+    <text x="298" y="264" font-size="9.5" fill="#94a3b8" text-anchor="middle">6–24 core</text>
+
+    <!-- segment C -->
+    <text x="418" y="234" font-size="10.5" font-weight="700" fill="#0369a1" text-anchor="middle">SEGMEN C</text>
+    <text x="418" y="250" font-size="9.5" fill="#64748b" text-anchor="middle">drop</text>
+    <text x="418" y="264" font-size="9.5" fill="#94a3b8" text-anchor="middle">1–4 core</text>
+
+    <!-- segment D -->
+    <text x="632" y="234" font-size="10.5" font-weight="700" fill="#047857" text-anchor="middle">SEGMEN D</text>
+    <text x="632" y="250" font-size="9.5" fill="#64748b" text-anchor="middle">indoor</text>
+    <text x="632" y="264" font-size="9.5" fill="#94a3b8" text-anchor="middle">1–2 core</text>
+
+    <!-- legend divider -->
+    <line x1="24" y1="300" x2="876" y2="300" stroke="#f1f5f9" stroke-width="2"/>
+
+    <!-- legend: aktif vs pasif -->
+    <rect x="24" y="326" width="16" height="16" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+    <text x="46" y="339" font-size="10.5" fill="#334155">Aktif: OLT, ONT, perangkat</text>
+
+    <rect x="300" y="326" width="16" height="16" rx="4" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.6"/>
+    <text x="322" y="339" font-size="10.5" fill="#334155">Pasif: ODC, ODP, OTP, roset, splitter, kabel</text>
+
+    <line x1="640" y1="334" x2="684" y2="334" stroke="#0ea5e9" stroke-width="3"/>
+    <text x="692" y="339" font-size="10.5" fill="#64748b">serat optik (cahaya)</text>
+
+    <!-- note -->
+    <text x="450" y="392" font-size="10.5" fill="#94a3b8" text-anchor="middle">Aktif = butuh daya &amp; elektronika; pasif = tidak berdaya. Segmen A→D: core makin sedikit karena splitter.</text>
+  </g>
+</svg>

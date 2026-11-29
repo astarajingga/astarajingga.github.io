@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Diagram tiga opsi kabel feeder G.652.D loose tube: duct konvensional dengan pipa HDPE 48 sampai 264 core; micro duct air-blow 10/8 dan 12/10 mm hingga 7 way; aerial 48 sampai 96 core dengan messenger; catatan dari STO minimal 144 core">
+  <rect x="0.5" y="0.5" width="899" height="419" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="'Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+
+    <!-- title -->
+    <text x="450" y="28" font-size="13" font-weight="700" fill="#334155" text-anchor="middle">Kabel feeder G.652.D loose tube — tiga opsi penarikan</text>
+
+    <!-- ============ (a) Duct konvensional ============ -->
+    <g>
+      <text x="154" y="58" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">(a) Duct konvensional</text>
+      <text x="154" y="75" font-size="9.5" fill="#64748b" text-anchor="middle">+ pipa HDPE</text>
+      <!-- sketch -->
+      <rect x="44" y="100" width="220" height="140" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <rect x="74" y="128" width="160" height="84" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+      <rect x="98" y="158" width="112" height="24" rx="4" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.4"/>
+      <line x1="98" y1="170" x2="210" y2="170" stroke="#0ea5e9" stroke-width="2.4"/>
+      <text x="154" y="118" font-size="9.5" fill="#64748b" text-anchor="middle">duct</text>
+      <text x="154" y="153" font-size="9.5" fill="#64748b" text-anchor="middle">pipa HDPE</text>
+      <text x="154" y="200" font-size="9.5" fill="#0369a1" text-anchor="middle">kabel</text>
+      <!-- capacity -->
+      <text x="154" y="262" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">48–264 core</text>
+      <text x="154" y="280" font-size="9.5" fill="#94a3b8" text-anchor="middle">kabel di dalam pipa HDPE di dalam duct</text>
+    </g>
+
+    <!-- ============ (b) Micro duct air-blow ============ -->
+    <g>
+      <text x="442" y="58" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">(b) Micro duct air-blow</text>
+      <text x="442" y="75" font-size="9.5" fill="#64748b" text-anchor="middle">10/8 &amp; 12/10 mm</text>
+      <!-- sketch -->
+      <rect x="332" y="100" width="220" height="140" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <rect x="352" y="120" width="180" height="100" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+      <!-- up to 7 micro ducts -->
+      <g fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.2">
+        <circle cx="385" cy="148" r="9"/>
+        <circle cx="420" cy="148" r="9"/>
+        <circle cx="455" cy="148" r="9"/>
+        <circle cx="490" cy="148" r="9"/>
+        <circle cx="385" cy="194" r="9"/>
+        <circle cx="420" cy="194" r="9"/>
+        <circle cx="455" cy="194" r="9"/>
+      </g>
+      <text x="442" y="118" font-size="9.5" fill="#64748b" text-anchor="middle">duct luar</text>
+      <!-- capacity -->
+      <text x="442" y="262" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">hingga 7 way</text>
+      <text x="442" y="280" font-size="9.5" fill="#94a3b8" text-anchor="middle">micro duct ditiup udara (air-blow)</text>
+    </g>
+
+    <!-- ============ (c) Aerial ============ -->
+    <g>
+      <text x="730" y="58" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">(c) Aerial</text>
+      <text x="730" y="75" font-size="9.5" fill="#64748b" text-anchor="middle">dengan messenger</text>
+      <!-- sketch -->
+      <rect x="620" y="100" width="220" height="140" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <!-- poles -->
+      <rect x="648" y="132" width="12" height="86" rx="2" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+      <rect x="790" y="132" width="12" height="86" rx="2" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+      <!-- messenger -->
+      <line x1="654" y1="142" x2="796" y2="142" stroke="#64748b" stroke-width="2"/>
+      <!-- cable hanging -->
+      <path d="M654,152 C690,168 750,168 796,152" fill="none" stroke="#0ea5e9" stroke-width="2.4"/>
+      <text x="724" y="146" font-size="9.5" fill="#64748b">messenger</text>
+      <text x="724" y="178" font-size="9.5" fill="#0369a1">kabel</text>
+      <text x="724" y="212" font-size="9.5" fill="#94a3b8">tiang</text>
+      <!-- capacity -->
+      <text x="730" y="262" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">48–96 core</text>
+      <text x="730" y="280" font-size="9.5" fill="#94a3b8" text-anchor="middle">kabel diikat ke messenger di tiang</text>
+    </g>
+
+    <!-- bottom note -->
+    <rect x="24" y="305" width="852" height="90" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="44" y="330" font-size="11" font-weight="600" fill="#334155">Catatan:</text>
+    <text x="44" y="350" font-size="10.5" fill="#64748b">Semua feeder memakai kabel G.652.D loose tube; jumlah core menentukan kapasitas ODC/ODP di hilir.</text>
+    <text x="44" y="370" font-size="10.5" font-weight="600" fill="#334155">Dari STO minimal 144 core.</text>
+  </g>
+</svg>
